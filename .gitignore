@@ -22,3 +22,20 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Testing
+coverage
+
+# Convex
+convex/_generated
+
+# Package manager
+.pnpm-store/
